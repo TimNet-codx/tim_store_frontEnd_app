@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [  
+    {
+      "name": "Flutter: Run with Splash",
+      "type": "dart",
+      "request": "launch",
+      "preLaunchTask": "Create Native Splash"
+    }
+  ]
+}
